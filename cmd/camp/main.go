@@ -20,6 +20,8 @@ func main() {
 		log.Fatal(err)
 	}
 
+	// Added a new feature in this the project
+
 	contactRepository := contact.NewRepository(db)
 	contactHandler := contact.NewHandler(contactRepository)
 
